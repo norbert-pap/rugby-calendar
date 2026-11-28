@@ -7,7 +7,7 @@ X-WR-CALDESC:Harlequins, Hurricanes (NZ), and men's senior internationals.
   Public fixtures from Gainline.
 X-WR-CALNAME:Rugby
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261128T122545Z
+X-LAST-REFRESHED:20261128T182306Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
@@ -266,11 +266,11 @@ BEGIN:VEVENT
 SUMMARY:Italy 23 - 21 Fiji
 DTSTART:20261127T164000Z
 DTEND:20261127T194000Z
-DTSTAMP:20261128T113608Z
+DTSTAMP:20261128T153611Z
 UID:match-5694@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 23 
  - 21\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261128T113608Z
+LAST-MODIFIED:20261128T153611Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -278,25 +278,23 @@ BEGIN:VEVENT
 SUMMARY:Ireland 38 - 14 Australia
 DTSTART:20261127T201000Z
 DTEND:20261127T231000Z
-DTSTAMP:20261128T113610Z
+DTSTAMP:20261128T163613Z
 UID:match-5695@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 38 
  - 14\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261128T113610Z
+LAST-MODIFIED:20261128T163613Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wales vs Japan
+SUMMARY:Wales 40 - 10 Japan
 DTSTART:20261128T131000Z
 DTEND:20261128T161000Z
-DTSTAMP:20261128T122545Z
+DTSTAMP:20261128T163612Z
 UID:match-5696@gainline.app
-DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
- by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 3\nUHF: search W
- ales in Live events\nChannel listing checked: 2026-11-28 12:25 UTC\n[/Spor
- ts calendar viewing]
-LAST-MODIFIED:20261128T122545Z
+DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 40 
+ - 10\nStatus: full_time\n\nPowered by Gainline.
+LAST-MODIFIED:20261128T163612Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -304,13 +302,13 @@ BEGIN:VEVENT
 SUMMARY:England vs New Zealand
 DTSTART:20261128T164000Z
 DTEND:20261128T194000Z
-DTSTAMP:20261128T122545Z
+DTSTAMP:20261128T182306Z
 UID:match-5697@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
  by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 6\nUHF: search E
- ngland in Live events\nChannel listing checked: 2026-11-28 12:25 UTC\n[/Sp
+ ngland in Live events\nChannel listing checked: 2026-11-28 18:23 UTC\n[/Sp
  orts calendar viewing]
-LAST-MODIFIED:20261128T122545Z
+LAST-MODIFIED:20261128T182306Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -318,13 +316,13 @@ BEGIN:VEVENT
 SUMMARY:Scotland vs Argentina
 DTSTART:20261129T131000Z
 DTEND:20261129T161000Z
-DTSTAMP:20261128T122545Z
+DTSTAMP:20261128T182306Z
 UID:match-5698@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
  by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 19\nUHF: search 
- Scotland in Live events\nChannel listing checked: 2026-11-28 12:25 UTC\n[/
+ Scotland in Live events\nChannel listing checked: 2026-11-28 18:23 UTC\n[/
  Sports calendar viewing]
-LAST-MODIFIED:20261128T122545Z
+LAST-MODIFIED:20261128T182306Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -332,13 +330,13 @@ BEGIN:VEVENT
 SUMMARY:France vs South Africa
 DTSTART:20261129T164000Z
 DTEND:20261129T194000Z
-DTSTAMP:20261128T122545Z
+DTSTAMP:20261128T182306Z
 UID:match-5699@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
  by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 29\nUHF: search 
- France in Live events\nChannel listing checked: 2026-11-28 12:25 UTC\n[/Sp
+ France in Live events\nChannel listing checked: 2026-11-28 18:23 UTC\n[/Sp
  orts calendar viewing]
-LAST-MODIFIED:20261128T122545Z
+LAST-MODIFIED:20261128T182306Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -346,11 +344,11 @@ BEGIN:VEVENT
 SUMMARY:Harlequins: Harlequins vs Leicester Tigers
 DTSTART:20261205T150500Z
 DTEND:20261205T180500Z
-DTSTAMP:20261125T150514Z
+DTSTAMP:20261128T151006Z
 UID:match-5897@gainline.app
 DESCRIPTION:English Premiership\nStage: Regular Season\nRound: 6\n\nPowere
  d by Gainline.
-LAST-MODIFIED:20261125T150514Z
+LAST-MODIFIED:20261128T151006Z
 LOCATION:Twickenham Stoop
 STATUS:CONFIRMED
 END:VEVENT
@@ -468,10 +466,10 @@ BEGIN:VEVENT
 SUMMARY:France vs Wales
 DTSTART:20270206T164000Z
 DTEND:20270206T194000Z
-DTSTAMP:20260607T181916Z
+DTSTAMP:20261128T163144Z
 UID:match-5618@gainline.app
 DESCRIPTION:Six Nations\n\nPowered by Gainline.
-LAST-MODIFIED:20260607T181916Z
+LAST-MODIFIED:20261128T163144Z
 LOCATION:Venue TBD
 STATUS:CONFIRMED
 END:VEVENT
