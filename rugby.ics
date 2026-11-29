@@ -7,7 +7,7 @@ X-WR-CALDESC:Harlequins, Hurricanes (NZ), and men's senior internationals.
   Public fixtures from Gainline.
 X-WR-CALNAME:Rugby
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261129T063024Z
+X-LAST-REFRESHED:20261129T122607Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
@@ -302,11 +302,11 @@ BEGIN:VEVENT
 SUMMARY:England 8 - 26 New Zealand
 DTSTART:20261128T164000Z
 DTEND:20261128T194000Z
-DTSTAMP:20261129T003610Z
+DTSTAMP:20261129T103610Z
 UID:match-5697@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 8 -
   26\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261129T003610Z
+LAST-MODIFIED:20261129T103610Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -314,13 +314,13 @@ BEGIN:VEVENT
 SUMMARY:Scotland vs Argentina
 DTSTART:20261129T131000Z
 DTEND:20261129T161000Z
-DTSTAMP:20261129T063024Z
+DTSTAMP:20261129T122607Z
 UID:match-5698@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
- by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 19\nUHF: search 
- Scotland in Live events\nChannel listing checked: 2026-11-29 06:30 UTC\n[/
- Sports calendar viewing]
-LAST-MODIFIED:20261129T063024Z
+ by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 6\nUHF: search S
+ cotland in Live events\nChannel listing checked: 2026-11-29 12:26 UTC\n[/S
+ ports calendar viewing]
+LAST-MODIFIED:20261129T122607Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -328,13 +328,13 @@ BEGIN:VEVENT
 SUMMARY:France vs South Africa
 DTSTART:20261129T164000Z
 DTEND:20261129T194000Z
-DTSTAMP:20261129T063024Z
+DTSTAMP:20261129T122607Z
 UID:match-5699@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
- by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 29\nUHF: search 
- France in Live events\nChannel listing checked: 2026-11-29 06:30 UTC\n[/Sp
+ by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 16\nUHF: search 
+ France in Live events\nChannel listing checked: 2026-11-29 12:26 UTC\n[/Sp
  orts calendar viewing]
-LAST-MODIFIED:20261129T063024Z
+LAST-MODIFIED:20261129T122607Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -342,11 +342,11 @@ BEGIN:VEVENT
 SUMMARY:Harlequins: Harlequins vs Leicester Tigers
 DTSTART:20261205T150500Z
 DTEND:20261205T180500Z
-DTSTAMP:20261129T041005Z
+DTSTAMP:20261129T081232Z
 UID:match-5897@gainline.app
 DESCRIPTION:English Premiership\nStage: Regular Season\nRound: 6\n\nPowere
  d by Gainline.
-LAST-MODIFIED:20261129T041005Z
+LAST-MODIFIED:20261129T081232Z
 LOCATION:Twickenham Stoop
 STATUS:CONFIRMED
 END:VEVENT
