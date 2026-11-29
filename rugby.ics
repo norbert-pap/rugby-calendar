@@ -7,7 +7,7 @@ X-WR-CALDESC:Harlequins, Hurricanes (NZ), and men's senior internationals.
   Public fixtures from Gainline.
 X-WR-CALNAME:Rugby
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261128T182306Z
+X-LAST-REFRESHED:20261129T004530Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
@@ -290,25 +290,23 @@ BEGIN:VEVENT
 SUMMARY:Wales 40 - 10 Japan
 DTSTART:20261128T131000Z
 DTEND:20261128T161000Z
-DTSTAMP:20261128T163612Z
+DTSTAMP:20261128T224116Z
 UID:match-5696@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 40 
  - 10\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261128T163612Z
+LAST-MODIFIED:20261128T224116Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:England vs New Zealand
+SUMMARY:England 8 - 26 New Zealand
 DTSTART:20261128T164000Z
 DTEND:20261128T194000Z
-DTSTAMP:20261128T182306Z
+DTSTAMP:20261129T003610Z
 UID:match-5697@gainline.app
-DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
- by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 6\nUHF: search E
- ngland in Live events\nChannel listing checked: 2026-11-28 18:23 UTC\n[/Sp
- orts calendar viewing]
-LAST-MODIFIED:20261128T182306Z
+DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 8 -
+  26\nStatus: full_time\n\nPowered by Gainline.
+LAST-MODIFIED:20261129T003610Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -316,13 +314,13 @@ BEGIN:VEVENT
 SUMMARY:Scotland vs Argentina
 DTSTART:20261129T131000Z
 DTEND:20261129T161000Z
-DTSTAMP:20261128T182306Z
+DTSTAMP:20261129T004530Z
 UID:match-5698@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
  by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 19\nUHF: search 
- Scotland in Live events\nChannel listing checked: 2026-11-28 18:23 UTC\n[/
+ Scotland in Live events\nChannel listing checked: 2026-11-29 00:45 UTC\n[/
  Sports calendar viewing]
-LAST-MODIFIED:20261128T182306Z
+LAST-MODIFIED:20261129T004530Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -330,13 +328,13 @@ BEGIN:VEVENT
 SUMMARY:France vs South Africa
 DTSTART:20261129T164000Z
 DTEND:20261129T194000Z
-DTSTAMP:20261128T182306Z
+DTSTAMP:20261129T004530Z
 UID:match-5699@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
  by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 29\nUHF: search 
- France in Live events\nChannel listing checked: 2026-11-28 18:23 UTC\n[/Sp
+ France in Live events\nChannel listing checked: 2026-11-29 00:45 UTC\n[/Sp
  orts calendar viewing]
-LAST-MODIFIED:20261128T182306Z
+LAST-MODIFIED:20261129T004530Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
