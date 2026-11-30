@@ -7,7 +7,7 @@ X-WR-CALDESC:Harlequins, Hurricanes (NZ), and men's senior internationals.
   Public fixtures from Gainline.
 X-WR-CALNAME:Rugby
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261129T182337Z
+X-LAST-REFRESHED:20261130T004556Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
@@ -74,11 +74,11 @@ BEGIN:VEVENT
 SUMMARY:France 54 - 17 Fiji
 DTSTART:20261107T201000Z
 DTEND:20261107T231000Z
-DTSTAMP:20261108T043843Z
+DTSTAMP:20261129T202019Z
 UID:match-5680@gainline.app
 DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 4\nSc
  ore: 54 - 17\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261108T043843Z
+LAST-MODIFIED:20261129T202019Z
 LOCATION:Groupama Stadium
 STATUS:CONFIRMED
 END:VEVENT
@@ -314,25 +314,23 @@ BEGIN:VEVENT
 SUMMARY:Scotland 26 - 34 Argentina
 DTSTART:20261129T131000Z
 DTEND:20261129T161000Z
-DTSTAMP:20261129T163609Z
+DTSTAMP:20261129T183610Z
 UID:match-5698@gainline.app
 DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 26 
  - 34\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261129T163609Z
+LAST-MODIFIED:20261129T183610Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:France vs South Africa
+SUMMARY:France 40 - 34 South Africa
 DTSTART:20261129T164000Z
 DTEND:20261129T194000Z
-DTSTAMP:20261129T182337Z
+DTSTAMP:20261129T233730Z
 UID:match-5699@gainline.app
-DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\n\nPowered 
- by Gainline.\n\n[Sports calendar viewing]\nWatch on: STAN 16\nUHF: search 
- France in Live events\nChannel listing checked: 2026-11-29 18:23 UTC\n[/Sp
- orts calendar viewing]
-LAST-MODIFIED:20261129T182337Z
+DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 40 
+ - 34\nStatus: full_time\n\nPowered by Gainline.
+LAST-MODIFIED:20261129T233730Z
 LOCATION:Allianz Stadium
 STATUS:CONFIRMED
 END:VEVENT
