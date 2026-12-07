@@ -7,30 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261108T133617
-UID:match-5678@gainline.app
-DTSTART:20261107T141000Z
-DTEND:20261107T171000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 4\nSco
- re: 21 - 43\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261108T133617
-LOCATION:Scottish Gas Murrayfield
-STATUS:CONFIRMED
-SUMMARY:Scotland 21 - 43 New Zealand
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261114T202831
-UID:match-5679@gainline.app
-DTSTART:20261107T164000Z
-DTEND:20261107T194000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 4\nSco
- re: 28 - 21\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261114T202831
-LOCATION:Principality Stadium
-STATUS:CONFIRMED
-SUMMARY:Wales 28 - 21 Japan
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261129T202019
 UID:match-5680@gainline.app
 DTSTART:20261107T201000Z
