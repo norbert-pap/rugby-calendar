@@ -7,18 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261109T173612
-UID:match-5681@gainline.app
-DTSTART:20261108T151000Z
-DTEND:20261108T181000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 4\nSco
- re: 45 - 22\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261109T173612
-LOCATION:Allianz Stadium
-STATUS:CONFIRMED
-SUMMARY:England 45 - 22 Australia
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261115T195204
 UID:match-5682@gainline.app
 DTSTART:20261113T201000Z
