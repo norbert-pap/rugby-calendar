@@ -7,30 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261120T223524
-UID:match-5684@gainline.app
-DTSTART:20261114T141000Z
-DTEND:20261114T171000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 5\nSco
- re: 35 - 28\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261120T223524
-LOCATION:Principality Stadium
-STATUS:CONFIRMED
-SUMMARY:Wales 35 - 28 New Zealand
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261117T153003
-UID:match-5685@gainline.app
-DTSTART:20261114T164000Z
-DTEND:20261114T194000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 5\nSco
- re: 78 - 15\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261117T153003
-LOCATION:Allianz Stadium
-STATUS:CONFIRMED
-SUMMARY:England 78 - 15 Japan
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261117T153003
 UID:match-5686@gainline.app
 DTSTART:20261114T201000Z
