@@ -7,18 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261115T195204
-UID:match-5682@gainline.app
-DTSTART:20261113T201000Z
-DTEND:20261113T231000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 5\nSco
- re: 21 - 19\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261115T195204
-LOCATION:Stade de France
-STATUS:CONFIRMED
-SUMMARY:France 21 - 19 South Africa
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261117T153002
 UID:match-5683@gainline.app
 DTSTART:20261114T114000Z
