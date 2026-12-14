@@ -7,18 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261117T153002
-UID:match-5683@gainline.app
-DTSTART:20261114T114000Z
-DTEND:20261114T144000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 5\nSco
- re: 14 - 19\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261117T153002
-LOCATION:Stadio Luigi Ferraris
-STATUS:CONFIRMED
-SUMMARY:Italy 14 - 19 Argentina
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261120T223524
 UID:match-5684@gainline.app
 DTSTART:20261114T141000Z
