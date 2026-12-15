@@ -7,18 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261117T153003
-UID:match-5686@gainline.app
-DTSTART:20261114T201000Z
-DTEND:20261114T231000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 5\nSco
- re: 43 - 15\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261117T153003
-LOCATION:Aviva Stadium
-STATUS:CONFIRMED
-SUMMARY:Ireland 43 - 15 Fiji
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261201T231205
 UID:match-5687@gainline.app
 DTSTART:20261115T151000Z
