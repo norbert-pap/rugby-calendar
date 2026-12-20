@@ -7,34 +7,19 @@ X-WR-CALDESC:Major PDC tournaments and published sessions. Source: CSWStat
  s. UK channel labels\; local times use DTSTART.
 X-WR-CALNAME:Darts — Major televised tournaments
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261219T182957Z
+X-LAST-REFRESHED:20261220T004215Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
 SUMMARY:Grand Slam of Darts (Sky Sports)
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261123
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:event-grand-slam-of-darts-2026-11-14@cswdarts.co.uk
 DESCRIPTION:Grand Slam of Darts\, 14 to 22 November 2026. Live in the UK o
  n Sky Sports. Won by Gerwyn Price.\n\n[Sports calendar viewing]\nBroadcast
  er: Sky Sports (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
-LOCATION:WV Active Aldersley\, Wolverhampton
-TRANSP:TRANSPARENT
-URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grand Slam of Darts: Last 16 (Sky Sports)
-DTSTART:20261119T190000Z
-DTEND:20261119T220000Z
-DTSTAMP:20261219T182957Z
-UID:session-grand-slam-of-darts-2026-11-19-1900-last-16@cswdarts.co.uk
-DESCRIPTION:Last 16. Best of 19 legs. Start time as published\; the finish
-  depends on the matches. Live in the UK on Sky Sports. Draw\, odds and res
- ults: https://cswdarts.co.uk/darts/grand-slam-of-darts/2026\n\n[Sports cal
- endar viewing]\nBroadcaster: Sky Sports (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:WV Active Aldersley\, Wolverhampton
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2026
@@ -43,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Slam of Darts: Quarter-finals (Sky Sports)
 DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-grand-slam-of-darts-2026-11-21-1900-quarter-finals@cswdarts.co
  .uk
 DESCRIPTION:Quarter-finals. Best of 31 legs. Start time as published\; the
@@ -51,7 +36,7 @@ DESCRIPTION:Quarter-finals. Best of 31 legs. Start time as published\; the
  and results: https://cswdarts.co.uk/darts/grand-slam-of-darts/2026\n\n[Spo
  rts calendar viewing]\nBroadcaster: Sky Sports (UK)\n[/Sports calendar vie
  wing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:WV Active Aldersley\, Wolverhampton
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2026
@@ -60,14 +45,14 @@ BEGIN:VEVENT
 SUMMARY:Grand Slam of Darts: Semi-finals (Sky Sports)
 DTSTART:20261122T130000Z
 DTEND:20261122T160000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-grand-slam-of-darts-2026-11-22-1300-semi-finals@cswdarts.co.uk
 DESCRIPTION:Semi-finals. Best of 31 legs. Start time as published\; the fi
  nish depends on the matches. Live in the UK on Sky Sports. Draw\, odds and
   results: https://cswdarts.co.uk/darts/grand-slam-of-darts/2026\n\n[Sports
   calendar viewing]\nBroadcaster: Sky Sports (UK)\n[/Sports calendar viewin
  g]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:WV Active Aldersley\, Wolverhampton
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2026
@@ -76,13 +61,13 @@ BEGIN:VEVENT
 SUMMARY:Grand Slam of Darts: Final (Sky Sports)
 DTSTART:20261122T193000Z
 DTEND:20261122T223000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-grand-slam-of-darts-2026-11-22-1930-final@cswdarts.co.uk
 DESCRIPTION:Final. Best of 31 legs. Start time as published\; the finish d
  epends on the matches. Live in the UK on Sky Sports. Draw\, odds and resul
  ts: https://cswdarts.co.uk/darts/grand-slam-of-darts/2026\n\n[Sports calen
  dar viewing]\nBroadcaster: Sky Sports (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:WV Active Aldersley\, Wolverhampton
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2026
@@ -91,12 +76,12 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals (ITV4)
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:event-players-championship-finals-2026-11-27@cswdarts.co.uk
 DESCRIPTION:Players Championship Finals\, 27 to 29 November 2026. Live in 
  the UK on ITV4. Won by Martin Schindler.\n\n[Sports calendar viewing]\nBro
  adcaster: ITV4 (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -105,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: First round (ITV4)
 DTSTART:20261127T130000Z
 DTEND:20261127T160000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-27-1300-first-round@cswdar
  ts.co.uk
 DESCRIPTION:First round. Best of 11 legs. Order of play: Charlie Manby v M
@@ -120,7 +105,7 @@ DESCRIPTION:First round. Best of 11 legs. Order of play: Charlie Manby v M
  results: https://cswdarts.co.uk/darts/players-championship-finals/2026\n\n
  [Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewi
  ng]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -129,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: First round (ITV4)
 DTSTART:20261127T190000Z
 DTEND:20261127T220000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-27-1900-first-round@cswdar
  ts.co.uk
 DESCRIPTION:First round. Best of 11 legs. Order of play: Jeffrey de Graaf 
@@ -144,7 +129,7 @@ DESCRIPTION:First round. Best of 11 legs. Order of play: Jeffrey de Graaf
  TV4. Draw\, odds and results: https://cswdarts.co.uk/darts/players-champio
  nship-finals/2026\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/
  Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -153,14 +138,14 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: Second round (ITV4)
 DTSTART:20261128T130000Z
 DTEND:20261128T160000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-28-1300-second-round@cswda
  rts.co.uk
 DESCRIPTION:Second round. Best of 11 legs. Start time as published\; the f
  inish depends on the matches. Live in the UK on ITV4. Draw\, odds and resu
  lts: https://cswdarts.co.uk/darts/players-championship-finals/2026\n\n[Spo
  rts calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -169,14 +154,14 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: Third round (ITV4)
 DTSTART:20261128T190000Z
 DTEND:20261128T220000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-28-1900-third-round@cswdar
  ts.co.uk
 DESCRIPTION:Third round. Best of 19 legs. Start time as published\; the fi
  nish depends on the matches. Live in the UK on ITV4. Draw\, odds and resul
  ts: https://cswdarts.co.uk/darts/players-championship-finals/2026\n\n[Spor
  ts calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -185,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: Quarter-finals (ITV4)
 DTSTART:20261129T130000Z
 DTEND:20261129T160000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-29-1300-quarter-finals@csw
  darts.co.uk
 DESCRIPTION:Quarter-finals. Best of 19 legs. Start time as published\; the
@@ -193,7 +178,7 @@ DESCRIPTION:Quarter-finals. Best of 19 legs. Start time as published\; the
  sults: https://cswdarts.co.uk/darts/players-championship-finals/2026\n\n[S
  ports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing
  ]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -202,14 +187,14 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: Final (ITV4)
 DTSTART:20261129T190000Z
 DTEND:20261129T220000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-29-1900-final@cswdarts.co.
  uk
 DESCRIPTION:Final. Best of 21 legs. Start time as published\; the finish d
  epends on the matches. Live in the UK on ITV4. Draw\, odds and results: ht
  tps://cswdarts.co.uk/darts/players-championship-finals/2026\n\n[Sports cal
  endar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -218,14 +203,14 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals: Semi-finals (ITV4)
 DTSTART:20261129T190000Z
 DTEND:20261129T220000Z
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:session-players-championship-finals-2026-11-29-1900-semi-finals@cswdar
  ts.co.uk
 DESCRIPTION:Semi-finals. Best of 21 legs. Start time as published\; the fi
  nish depends on the matches. Live in the UK on ITV4. Draw\, odds and resul
  ts: https://cswdarts.co.uk/darts/players-championship-finals/2026\n\n[Spor
  ts calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2026
@@ -234,14 +219,154 @@ BEGIN:VEVENT
 SUMMARY:World Darts Championship (Sky Sports)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261219T182957Z
+DTSTAMP:20261220T004215Z
 UID:event-world-darts-championship-2026-12-11@cswdarts.co.uk
 DESCRIPTION:World Darts Championship\, 11 December 2026 to 3 January 2027.
   Live in the UK on Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: 
  Sky Sports (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261219T182957Z
+LAST-MODIFIED:20261220T004215Z
 LOCATION:Alexandra Palace (Great Hall)\, London
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/world-darts-championship/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Masters (ITV4)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261220T004215Z
+UID:event-world-masters-2027-01-27@cswdarts.co.uk
+DESCRIPTION:World Masters\, 27 to 31 January 2027. Live in the UK on ITV4.
+ \n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar v
+ iewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Milton Keynes
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/world-masters/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Premier League Darts (Sky Sports)
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270528
+DTSTAMP:20261220T004215Z
+UID:event-premier-league-darts-2027-02-04@cswdarts.co.uk
+DESCRIPTION:Premier League Darts\, 4 February to 27 May 2027. Live in the 
+ UK on Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (U
+ K)\n[/Sports calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Opens in Glasgow\, 17 nights on tour\, finals night at The O2\, L
+ ondon
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/premier-league-darts/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UK Open (ITV4)
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+DTSTAMP:20261220T004215Z
+UID:event-uk-open-2027-03-05@cswdarts.co.uk
+DESCRIPTION:UK Open\, 5 to 7 March 2027. Live in the UK on ITV4.\n\n[Sport
+ s calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Butlin's Minehead
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/uk-open/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Cup of Darts (Sky Sports)
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20261220T004215Z
+UID:event-june-2027-2027-06-10@cswdarts.co.uk
+DESCRIPTION:World Cup of Darts\, 10 to 13 June 2027. Live in the UK on Sky
+  Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (UK)\n[/Spo
+ rts calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Frankfurt
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts-schedule
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Matchplay (Sky Sports)
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261220T004215Z
+UID:event-world-matchplay-2027-07-17@cswdarts.co.uk
+DESCRIPTION:World Matchplay\, 17 to 25 July 2027. Live in the UK on Sky Sp
+ orts.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (UK)\n[/Sports
+  calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Winter Gardens\, Blackpool
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/world-matchplay/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Series of Darts Finals (ITV4)
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+DTSTAMP:20261220T004215Z
+UID:event-world-series-of-darts-finals-2027-09-16@cswdarts.co.uk
+DESCRIPTION:World Series of Darts Finals\, 16 to 19 September 2027. Live i
+ n the UK on ITV4.\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/
+ Sports calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Amsterdam
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/world-series-of-darts-finals/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Grand Prix (Sky Sports)
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271004
+DTSTAMP:20261220T004215Z
+UID:event-world-grand-prix-2027-09-27@cswdarts.co.uk
+DESCRIPTION:World Grand Prix\, 27 September to 3 October 2027. Live in the
+  UK on Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (
+ UK)\n[/Sports calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Leicester
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/world-grand-prix/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:European Championship (ITV4)
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20261220T004215Z
+UID:event-european-championship-2027-10-26@cswdarts.co.uk
+DESCRIPTION:European Championship\, 26 to 31 October 2027. Live in the UK 
+ on ITV4.\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports ca
+ lendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Dortmund
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/european-championship/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grand Slam of Darts (Sky Sports)
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271115
+DTSTAMP:20261220T004215Z
+UID:event-grand-slam-of-darts-2027-11-06@cswdarts.co.uk
+DESCRIPTION:Grand Slam of Darts\, 6 to 14 November 2027. Live in the UK on
+  Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (UK)\n[
+ /Sports calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Wolverhampton
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Players Championship Finals (ITV4)
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+DTSTAMP:20261220T004215Z
+UID:event-players-championship-finals-2027-11-26@cswdarts.co.uk
+DESCRIPTION:Players Championship Finals\, 26 to 28 November 2027. Live in 
+ the UK on ITV4.\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sp
+ orts calendar viewing]
+LAST-MODIFIED:20261220T004215Z
+LOCATION:Butlin's Minehead
+TRANSP:TRANSPARENT
+URL:https://cswdarts.co.uk/darts/players-championship-finals/2027
 END:VEVENT
 END:VCALENDAR

@@ -2,18 +2,18 @@
   "sources": [
     {
       "name": "https://cswdarts.co.uk/darts-calendar.ics",
-      "events": 50
+      "events": 60
     }
   ],
   "duplicates_removed": 0,
-  "old_events_removed": 36,
-  "events": 14,
-  "last_successful_refresh": "2026-12-19T18:29:57.048752+00:00",
+  "old_events_removed": 37,
+  "events": 23,
+  "last_successful_refresh": "2026-12-20T00:42:15.630292+00:00",
   "optional_sources_unpublished": [],
-  "latest_event_start": "2026-12-11T00:00:00+00:00",
+  "latest_event_start": "2027-11-26T00:00:00+00:00",
   "watch": {
     "provider": "available",
     "matched_events": 0,
-    "hinted_events": 14
+    "hinted_events": 23
   }
 }
