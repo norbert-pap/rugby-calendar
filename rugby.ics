@@ -7,7 +7,7 @@ X-WR-CALDESC:Harlequins, Hurricanes (NZ), and men's senior internationals.
   Public fixtures from Gainline.
 X-WR-CALNAME:Rugby
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261220T122352Z
+X-LAST-REFRESHED:20261220T182341Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
@@ -191,14 +191,14 @@ LOCATION:St Helen's
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Harlequins: Bristol Bears vs Harlequins
+SUMMARY:Harlequins: Bristol Bears 27 - 15 Harlequins
 DTSTART:20261220T150000Z
 DTEND:20261220T180000Z
-DTSTAMP:20261220T105642Z
+DTSTAMP:20261220T175106Z
 UID:match-5904@gainline.app
-DESCRIPTION:English Premiership\nStage: Regular Season\nRound: 7\n\nPowere
- d by Gainline.
-LAST-MODIFIED:20261220T105642Z
+DESCRIPTION:English Premiership\nStage: Regular Season\nRound: 7\nScore: 2
+ 7 - 15\nStatus: full_time\n\nPowered by Gainline.
+LAST-MODIFIED:20261220T175106Z
 LOCATION:Ashton Gate Stadium
 STATUS:CONFIRMED
 END:VEVENT

@@ -4243,16 +4243,16 @@ STATUS:CONFIRMED
 SUMMARY:Harlequins 28 - 32 Leicester Tigers
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261220T105642
+DTSTAMP:20261220T175106
 UID:match-5904@gainline.app
 DTSTART:20261220T150000Z
 DTEND:20261220T180000Z
-DESCRIPTION:English Premiership\nStage: Regular Season\nRound: 7\n\nPowered
-  by Gainline.
-LAST-MODIFIED:20261220T105642
+DESCRIPTION:English Premiership\nStage: Regular Season\nRound: 7\nScore: 27
+  - 15\nStatus: full_time\n\nPowered by Gainline.
+LAST-MODIFIED:20261220T175106
 LOCATION:Ashton Gate Stadium
 STATUS:CONFIRMED
-SUMMARY:Bristol Bears vs Harlequins
+SUMMARY:Bristol Bears 27 - 15 Harlequins
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T170503
