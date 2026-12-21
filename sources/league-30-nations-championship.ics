@@ -7,54 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261122T163610
-UID:match-5688@gainline.app
-DTSTART:20261121T141000Z
-DTEND:20261121T171000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 6\nSco
- re: 37 - 12\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261122T163610
-LOCATION:Allianz Stadium
-STATUS:CONFIRMED
-SUMMARY:England 37 - 12 New Zealand
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261121T223322
-UID:match-5689@gainline.app
-DTSTART:20261121T141000Z
-DTEND:20261121T171000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 6\nSco
- re: 67 - 5\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261121T223322
-LOCATION:Murrayfield
-STATUS:CONFIRMED
-SUMMARY:Scotland 67 - 5 Japan
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T094437
-UID:match-5690@gainline.app
-DTSTART:20261121T164000Z
-DTEND:20261121T194000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 6\nSco
- re: 20 - 17\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261125T094437
-LOCATION:Aviva Stadium
-STATUS:CONFIRMED
-SUMMARY:Ireland 20 - 17 South Africa
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261122T113610
-UID:match-5691@gainline.app
-DTSTART:20261121T164000Z
-DTEND:20261121T194000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 6\nSco
- re: 16 - 21\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261122T113610
-LOCATION:Bluenergy Stadium
-STATUS:CONFIRMED
-SUMMARY:Italy 16 - 21 Fiji
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261122T203609
 UID:match-5692@gainline.app
 DTSTART:20261121T201000Z
