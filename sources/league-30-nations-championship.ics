@@ -7,30 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261122T203609
-UID:match-5692@gainline.app
-DTSTART:20261121T201000Z
-DTEND:20261121T231000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 6\nSco
- re: 45 - 17\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261122T203609
-LOCATION:Stade de France
-STATUS:CONFIRMED
-SUMMARY:France 45 - 17 Argentina
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261122T213611
-UID:match-5693@gainline.app
-DTSTART:20261121T201000Z
-DTEND:20261121T231000Z
-DESCRIPTION:Nations Championship\nStage: Northern Hemisphere\nRound: 6\nSco
- re: 26 - 29\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261122T213611
-LOCATION:Principality Stadium
-STATUS:CONFIRMED
-SUMMARY:Wales 26 - 29 Australia
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261128T153611
 UID:match-5694@gainline.app
 DTSTART:20261127T164000Z
