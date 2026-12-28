@@ -7,18 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261130T084336
-UID:match-5695@gainline.app
-DTSTART:20261127T201000Z
-DTEND:20261127T231000Z
-DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 38 -
-  14\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261130T084336
-LOCATION:Allianz Stadium
-STATUS:CONFIRMED
-SUMMARY:Ireland 38 - 14 Australia
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261128T224116
 UID:match-5696@gainline.app
 DTSTART:20261128T131000Z
