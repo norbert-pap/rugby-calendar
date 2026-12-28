@@ -7,30 +7,6 @@ X-WR-CALNAME:Nations Championship - Fixtures
 X-WR-CALDESC:Match fixtures for Nations Championship
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-DTSTAMP:20261128T224116
-UID:match-5696@gainline.app
-DTSTART:20261128T131000Z
-DTEND:20261128T161000Z
-DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 40 -
-  10\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261128T224116
-LOCATION:Allianz Stadium
-STATUS:CONFIRMED
-SUMMARY:Wales 40 - 10 Japan
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261129T133610
-UID:match-5697@gainline.app
-DTSTART:20261128T164000Z
-DTEND:20261128T194000Z
-DESCRIPTION:Nations Championship\nStage: Grand Final\nRound: 7\nScore: 8 - 
- 26\nStatus: full_time\n\nPowered by Gainline.
-LAST-MODIFIED:20261129T133610
-LOCATION:Allianz Stadium
-STATUS:CONFIRMED
-SUMMARY:England 8 - 26 New Zealand
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261130T113958
 UID:match-5698@gainline.app
 DTSTART:20261129T131000Z
