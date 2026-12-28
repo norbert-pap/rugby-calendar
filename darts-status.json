@@ -6,14 +6,14 @@
     }
   ],
   "duplicates_removed": 0,
-  "old_events_removed": 43,
-  "events": 17,
-  "last_successful_refresh": "2026-12-28T12:34:39.561794+00:00",
+  "old_events_removed": 44,
+  "events": 16,
+  "last_successful_refresh": "2026-12-28T18:31:32.186095+00:00",
   "optional_sources_unpublished": [],
   "latest_event_start": "2027-11-26T00:00:00+00:00",
   "watch": {
-    "provider": "available",
+    "provider": "unavailable",
     "matched_events": 0,
-    "hinted_events": 17
+    "hinted_events": 16
   }
 }
