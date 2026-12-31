@@ -7,19 +7,19 @@ X-WR-CALDESC:Major PDC tournaments and published sessions. Source: CSWStat
  s. UK channel labels\; local times use DTSTART.
 X-WR-CALNAME:Darts — Major televised tournaments
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-X-LAST-REFRESHED:20261231T004120Z
+X-LAST-REFRESHED:20261231T063913Z
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Budapest
 BEGIN:VEVENT
 SUMMARY:World Darts Championship (Sky Sports)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-world-darts-championship-2026-12-11@cswdarts.co.uk
 DESCRIPTION:World Darts Championship\, 11 December 2026 to 3 January 2027.
   Live in the UK on Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: 
  Sky Sports (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Alexandra Palace (Great Hall)\, London
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/world-darts-championship/2027
@@ -28,12 +28,12 @@ BEGIN:VEVENT
 SUMMARY:World Masters (ITV4)
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-world-masters-2027-01-27@cswdarts.co.uk
 DESCRIPTION:World Masters\, 27 to 31 January 2027. Live in the UK on ITV4.
  \n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar v
  iewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Milton Keynes
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/world-masters/2027
@@ -42,12 +42,12 @@ BEGIN:VEVENT
 SUMMARY:Premier League Darts (Sky Sports)
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270528
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-premier-league-darts-2027-02-04@cswdarts.co.uk
 DESCRIPTION:Premier League Darts\, 4 February to 27 May 2027. Live in the 
  UK on Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (U
  K)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Opens in Glasgow\, 17 nights including finals night at The O2\, L
  ondon
 TRANSP:TRANSPARENT
@@ -57,11 +57,11 @@ BEGIN:VEVENT
 SUMMARY:UK Open (ITV4)
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-uk-open-2027-03-05@cswdarts.co.uk
 DESCRIPTION:UK Open\, 5 to 7 March 2027. Live in the UK on ITV4.\n\n[Sport
  s calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/uk-open/2027
@@ -70,12 +70,12 @@ BEGIN:VEVENT
 SUMMARY:World Cup of Darts (Sky Sports)
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-june-2027-2027-06-10@cswdarts.co.uk
 DESCRIPTION:World Cup of Darts\, 10 to 13 June 2027. Live in the UK on Sky
   Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (UK)\n[/Spo
  rts calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Frankfurt
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts-schedule
@@ -84,12 +84,12 @@ BEGIN:VEVENT
 SUMMARY:World Matchplay (Sky Sports)
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270726
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-world-matchplay-2027-07-17@cswdarts.co.uk
 DESCRIPTION:World Matchplay\, 17 to 25 July 2027. Live in the UK on Sky Sp
  orts.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (UK)\n[/Sports
   calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Winter Gardens\, Blackpool
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/world-matchplay/2027
@@ -98,12 +98,12 @@ BEGIN:VEVENT
 SUMMARY:World Series of Darts Finals (ITV4)
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-world-series-of-darts-finals-2027-09-16@cswdarts.co.uk
 DESCRIPTION:World Series of Darts Finals\, 16 to 19 September 2027. Live i
  n the UK on ITV4.\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/
  Sports calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Amsterdam
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/world-series-of-darts-finals/2027
@@ -112,12 +112,12 @@ BEGIN:VEVENT
 SUMMARY:World Grand Prix (Sky Sports)
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271004
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-world-grand-prix-2027-09-27@cswdarts.co.uk
 DESCRIPTION:World Grand Prix\, 27 September to 3 October 2027. Live in the
   UK on Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (
  UK)\n[/Sports calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Leicester
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/world-grand-prix/2027
@@ -126,12 +126,12 @@ BEGIN:VEVENT
 SUMMARY:European Championship (ITV4)
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271101
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-european-championship-2027-10-26@cswdarts.co.uk
 DESCRIPTION:European Championship\, 26 to 31 October 2027. Live in the UK 
  on ITV4.\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sports ca
  lendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Dortmund
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/european-championship/2027
@@ -140,12 +140,12 @@ BEGIN:VEVENT
 SUMMARY:Grand Slam of Darts (Sky Sports)
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271115
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-grand-slam-of-darts-2027-11-06@cswdarts.co.uk
 DESCRIPTION:Grand Slam of Darts\, 6 to 14 November 2027. Live in the UK on
   Sky Sports.\n\n[Sports calendar viewing]\nBroadcaster: Sky Sports (UK)\n[
  /Sports calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Wolverhampton
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/grand-slam-of-darts/2027
@@ -154,12 +154,12 @@ BEGIN:VEVENT
 SUMMARY:Players Championship Finals (ITV4)
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271129
-DTSTAMP:20261231T004120Z
+DTSTAMP:20261231T063913Z
 UID:event-players-championship-finals-2027-11-26@cswdarts.co.uk
 DESCRIPTION:Players Championship Finals\, 26 to 28 November 2027. Live in 
  the UK on ITV4.\n\n[Sports calendar viewing]\nBroadcaster: ITV4 (UK)\n[/Sp
  orts calendar viewing]
-LAST-MODIFIED:20261231T004120Z
+LAST-MODIFIED:20261231T063913Z
 LOCATION:Butlin's Minehead
 TRANSP:TRANSPARENT
 URL:https://cswdarts.co.uk/darts/players-championship-finals/2027
