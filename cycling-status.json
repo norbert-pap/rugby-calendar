@@ -1,19 +1,21 @@
 {
   "sources": [
     {
-      "name": "https://calendariociclismo.app/feed/2026-wt.ics",
-      "events": 67
-    },
-    {
       "name": "https://calendariociclismo.app/feed/2027-wt.ics",
       "events": 48
     }
   ],
   "duplicates_removed": 0,
-  "old_events_removed": 67,
+  "old_events_removed": 0,
   "events": 48,
-  "last_successful_refresh": "2026-12-31T06:38:46.895535+00:00",
-  "optional_sources_unpublished": [],
+  "last_successful_refresh": "2027-01-02T07:10:06.650144+00:00",
+  "optional_sources_unpublished": [
+    {
+      "year": 2028,
+      "url": "https://calendariociclismo.app/feed/2028-wt.ics",
+      "reason": "not published (404)"
+    }
+  ],
   "latest_event_start": "2027-10-09T00:00:00+00:00",
   "watch": {
     "provider": "available",
