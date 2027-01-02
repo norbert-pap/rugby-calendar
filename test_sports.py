@@ -35,6 +35,13 @@ class SportsTests(unittest.TestCase):
         self.assertEqual(c.walk('VEVENT')[0].decoded('DTSTART'), date(2027, 5, 8))
         self.assertEqual(str(c.walk('VEVENT')[0]['UID']), '0@test')
 
+    def test_cycling_pipe_and_parenthesis_titles(self):
+        c, _ = sports.filter_feed('cycling', feed(
+            'Giro de Italia 2027 | Etapa 1 (2.UWT)', 'París-Roubaix 2027 (1.UWT)',
+            'Giro de Italia femenino 2027 | Etapa 1 (2.WWT ♀)', 'Vuelta a Suiza 2027 (2.UWT)'))
+        self.assertEqual([str(e['SUMMARY']) for e in c.walk('VEVENT')],
+                         ["Giro d'Italia 2027 · Stage 1", 'Paris-Roubaix 2027'])
+
     def test_all_eight_cycling_families(self):
         titles = [f'{name} 2027 [{category}]' for name, (_, category) in sports.CYCLING.items()]
         _, families = sports.filter_feed('cycling', feed(*titles))

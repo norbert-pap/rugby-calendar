@@ -67,10 +67,10 @@ def filter_feed(sport, body):
         family = None
         if sport == 'cycling':
             for original, (english, category) in CYCLING.items():
-                match = re.fullmatch(re.escape(original) + r' (\d{4})( · (?:Etapa \d+|Prólogo))? \[' + re.escape(category) + r'\]', title)
+                match = re.fullmatch(re.escape(original) + r' (\d{4})(?: [·|] (Etapa \d+|Prólogo))? [\[(]' + re.escape(category) + r'[\])]', title)
                 if match:
                     family = english
-                    suffix = (match[2] or '').replace('Etapa', 'Stage').replace('Prólogo', 'Prologue')
+                    suffix = (f' · {match[2]}' if match[2] else '').replace('Etapa', 'Stage').replace('Prólogo', 'Prologue')
                     title = f'{english} {match[1]}{suffix}'
                     break
         else:
